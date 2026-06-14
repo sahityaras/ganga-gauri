@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta property="dcterms:modified">2026-06-14T17:59:09Z</meta>
+    <meta name="generator" content="Ebook-lib 0.19.0"/>
+    <dc:identifier id="id">20260614175909</dc:identifier>
+    <dc:title>गङ्गा गौरी</dc:title>
+    <dc:language>ne</dc:language>
+    <dc:creator id="creator">लेखनाथ पौड्याल</dc:creator>
+    <dc:date>2026-06-14T17:59:09Z</dc:date>
+    <dc:publisher>Sahityaras</dc:publisher>
+    <meta name="source_publisher" content="कुन्तीदेवी भट्टराई"></meta>
+    <meta name="source_edition" content="पहिलो"></meta>
+    <meta name="source_year" content="२०६१"></meta>
+    <meta name="source_isbn" content=""></meta>
+    <meta name="book_about" content="गङ्गा गौरी महाकाव्यका केवल पाँच सर्ग उपलब्ध छन्, जसमा पाँचौँ सर्ग भने प्रारम्भिक अवस्थामै अधुरो रहेको छ। यस कृतिमा स्वर्गबाट मानवकल्याणका लागि पृथ्वीमा अवतरण गरेकी पवित्र गङ्गाको महिमामय कथा प्रस्तुत गरिएको छ। पहिलो सर्गमा ३२ मात्राको लययुक्त मात्रिक छन्दमा रचित ७७ पद्य छन्। दोस्रो सर्गमा वसन्ततिलका छन्दका रसपूर्ण ७० पद्य समावेश छन्। तेस्रो सर्गमा शार्दूलविक्रीडित छन्दका अत्यन्त मधुर ६८ पद्य रहेका छन् भने चौथो सर्गमा सरल अनुष्टुप् छन्दका ९० पद्य समेटिएका छन्। त्यसैगरी पाँचौँ सर्गमा आकर्षक वंशस्थ छन्दका २५ पद्य छन्। यसरी समग्र कृतिमा जम्मा ३०३ पद्य रहेका छन्। प्रत्येक सर्गको अन्त्यमा मनमोहक मालिनी छन्द प्रयोग गरिएको छ। यस कृतिमा लेखनाथको काव्ययात्राको रमणीय विश्राम झल्किन्छ र पाठकहरूले यसबाट काव्यरसको अद्भुत आनन्द अनुभव गर्न सक्छन्।"></meta>
+    <meta name="book_genre" content="महाकाव्य"></meta>
+    <meta name="book_slug" content="ganga-gauri"></meta>
+    <meta name="cover" content="cover-img"></meta>
+  </metadata>
+  <manifest>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
+    <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item href="fonts/BhotoSerifDevanagari-VF.ttf" id="static_1" media-type="application/font-sfnt"/>
+    <item href="text/titlepage.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="images/saras_logo.png" id="static_2" media-type="image/png"/>
+    <item href="text/copyrightpage.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="text/tocpage.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="text/ganga-snana-ra-gauri-darshana.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="text/dui-shabda.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="text/prathama-sarga.xhtml" id="chapter_6" media-type="application/xhtml+xml"/>
+    <item href="text/dvitiya-sarga.xhtml" id="chapter_7" media-type="application/xhtml+xml"/>
+    <item href="text/trritiya-sarga.xhtml" id="chapter_8" media-type="application/xhtml+xml"/>
+    <item href="text/chaturtha-sarga.xhtml" id="chapter_9" media-type="application/xhtml+xml"/>
+    <item href="text/panchama-sarga.xhtml" id="chapter_10" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter_0"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+    <itemref idref="chapter_6"/>
+    <itemref idref="chapter_7"/>
+    <itemref idref="chapter_8"/>
+    <itemref idref="chapter_9"/>
+    <itemref idref="chapter_10"/>
+  </spine>
+</package>
